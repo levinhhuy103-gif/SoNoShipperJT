@@ -25,7 +25,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract source
-        run: unzip SoNoShipperJT_Source.zip -d source
+        run: run: unzip SoNoShipperJT_Source_FIXED.zip -d source
 
       - name: Build APK
         run: cd source && gradle assembleDebug
