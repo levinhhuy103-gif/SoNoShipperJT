@@ -1,0 +1,7 @@
+Sổ Nợ Shipper J&T - Full source package
+
+Android WebView wrapper (Kotlin) + offline HTML app.
+Java target 17 and Kotlin JVM target 17 are aligned.
+Features: debt/COD records, collection/refund history, search/filter, summary, date reports, CSV export, JSON backup/restore.
+
+Open this folder as an Android Gradle project or upload all contents to the root of a GitHub repository.
